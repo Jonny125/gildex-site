@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light">
+<title>Gildex – Vereinsverwaltung aus Deutschland</title>
+<meta name="description" content="Gildex ist eine Verwaltungssoftware für eingetragene Vereine in Deutschland: Mitgliederverwaltung, Beitragseinzug und Finanzen, Terminplanung sowie Rollen- und Rechteverwaltung für den Vorstand. Server in Deutschland, DSGVO-konform. Unsere Website befindet sich derzeit im Aufbau.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://gildex.de/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gildex">
+<meta property="og:locale" content="de_DE">
+<meta property="og:url" content="https://gildex.de/">
+<meta property="og:title" content="Gildex – Vereinsverwaltung aus Deutschland">
+<meta property="og:description" content="Verwaltungssoftware für eingetragene Vereine in Deutschland. Unsere Website befindet sich derzeit im Aufbau.">
+<meta name="theme-color" content="#14261d">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%2314261d'/%3E%3Ccircle cx='32' cy='32' r='26' fill='none' stroke='%232c6e49' stroke-width='2'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia, serif' font-weight='700' font-size='30' fill='%23f2efe5'%3E%C2%A7%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --waldgruen:#2c6e49;
+    --waldgruen-dunkel:#1c4a31;
+    --tiefmoos:#14261d;
+    --pergament:#e9e5d8;
+    --pergament-hell:#f2efe5;
+    --siegelrot:#a23b2e;
+    --tinte:#211d17;
+    --linie:rgba(33,29,23,0.16);
+    --serif:Georgia,'Iowan Old Style','Times New Roman',Times,serif;
+    --sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--pergament-hell);
+    color:var(--tinte);
+    font-family:var(--sans);
+    line-height:1.6;
+    -webkit-text-size-adjust:100%;
+  }
+  .wrap{max-width:720px;margin:0 auto;padding:0 28px;}
+  a{color:var(--waldgruen-dunkel);}
+
+  header{border-bottom:1px solid var(--linie);}
+  .logo{
+    font-family:var(--serif);font-weight:700;font-size:22px;
+    color:var(--tiefmoos);letter-spacing:0.01em;text-decoration:none;
+    display:inline-block;padding:20px 0;
+  }
+  .logo .punkt{color:var(--siegelrot);}
+
+  main{padding:72px 0 64px;}
+  @media (max-width:560px){ main{padding:48px 0 44px;} }
+
+  .eyebrow{
+    font-family:var(--sans);font-size:12.5px;letter-spacing:0.16em;
+    text-transform:uppercase;color:var(--waldgruen-dunkel);font-weight:600;
+    display:flex;align-items:center;gap:12px;margin-bottom:22px;
+  }
+  .eyebrow::before{content:'';width:28px;height:1px;background:var(--siegelrot);display:inline-block;}
+
+  h1{
+    font-family:var(--serif);font-weight:700;
+    font-size:clamp(30px,5.4vw,44px);line-height:1.15;letter-spacing:-0.01em;
+    color:var(--tiefmoos);margin:0 0 20px;
+  }
+  .lead{font-size:18px;color:#3a352b;margin:0 0 40px;max-width:60ch;}
+
+  .rule{border:0;border-top:1px solid var(--linie);margin:40px 0;}
+
+  h2{
+    font-family:var(--serif);font-weight:700;font-size:20px;
+    color:var(--tiefmoos);margin:0 0 12px;
+  }
+  p{margin:0 0 16px;}
+  .beschreibung p{color:#3a352b;max-width:62ch;}
+  .beschreibung ul{
+    margin:16px 0 0;padding:0;list-style:none;max-width:62ch;
+  }
+  .beschreibung li{
+    padding:9px 0;border-top:1px solid var(--linie);
+    font-size:15.5px;color:#4a4536;display:flex;gap:10px;
+  }
+  .beschreibung li::before{content:'§';color:var(--siegelrot);font-family:var(--serif);font-weight:700;flex-shrink:0;}
+
+  .kontakt{
+    background:var(--pergament);border:1px solid var(--linie);border-radius:4px;
+    padding:22px 24px;margin-top:40px;
+  }
+  .kontakt p{margin:0;}
+  .kontakt .label{
+    font-size:12.5px;letter-spacing:0.12em;text-transform:uppercase;
+    color:#6b6553;font-weight:600;margin-bottom:6px;
+  }
+  .kontakt a{font-size:17px;font-weight:600;text-decoration:none;}
+  .kontakt a:hover{text-decoration:underline;}
+
+  footer{border-top:1px solid var(--linie);padding:28px 0 40px;}
+  .footer-links{display:flex;gap:20px;flex-wrap:wrap;font-size:14px;}
+  .footer-links a{color:#5c5646;text-decoration:none;}
+  .footer-links a:hover{color:var(--waldgruen-dunkel);}
+  .copyright{font-size:12.5px;color:#8a8370;margin-top:14px;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a href="/" class="logo">Gildex<span class="punkt">.</span></a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="eyebrow">Vereinsverwaltung &middot; Deutschland</div>
+    <h1>Unsere neue Website entsteht gerade.</h1>
+    <p class="lead">
+      Wir arbeiten an unserem neuen Auftritt. Diese Seite ist ein Platzhalter –
+      der vollständige Webauftritt folgt in Kürze.
+    </p>
+
+    <hr class="rule">
+
+    <div class="beschreibung">
+      <h2>Was ist Gildex?</h2>
+      <p>
+        Gildex ist eine Verwaltungssoftware für eingetragene Vereine im
+        deutschsprachigen Raum, mit Schwerpunkt Deutschland. Sie bündelt die
+        wiederkehrenden Aufgaben eines Vereinsjahres in einer Anwendung, statt
+        sie über Tabellen, E-Mail-Postfächer und einzelne Werkzeuge zu verteilen:
+      </p>
+      <ul>
+        <li>Mitgliederverwaltung – Stammdaten, Sparten, Ämter und Mitgliedschaften</li>
+        <li>Beitragseinzug und Finanzen – Kassenbuch, Beitragsläufe, SEPA-Lastschriften und Auswertung nach dem Sphären-Modell des &sect;&nbsp;64 AO</li>
+        <li>Terminplanung – Vereinskalender mit Zu- und Absagen sowie Anwesenheitslisten</li>
+        <li>Rollen- und Rechteverwaltung – fein abgestufte Berechtigungen für Vorstand und Gremien</li>
+      </ul>
+      <p style="margin-top:20px;">
+        Betrieben wird Gildex auf Servern in Deutschland, mit strikter Trennung
+        der Daten je Verein und einer Umsetzung nach der EU-Datenschutz-Grund­verordnung
+        (DSGVO).
+      </p>
+    </div>
+
+    <div class="kontakt">
+      <p class="label">Kontakt</p>
+      <p><a href="mailto:kontakt@gildex.de">kontakt@gildex.de</a></p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-links">
+      <a href="impressum.html">Impressum</a>
+      <a href="mailto:kontakt@gildex.de">kontakt@gildex.de</a>
+    </div>
+    <div class="copyright">&copy; 2026 Gildex</div>
+  </div>
+</footer>
+
+</body>
+</html>
